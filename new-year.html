@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>🎊 새해엔 영어 한 마디 더 · 액션영어</title>
+<meta name="description" content="2026 → 2027. 매일 30초씩 365일이면 어떻게 바뀔까요? 신규 가입 시 +2,000L + 1년 챌린지 자동 등록.">
+<meta property="og:title" content="🎊 새해 영어 결심 — 액션영어">
+<meta property="og:description" content="365일 도전 등록 · 매일 30초 · 가입 시 +2,000L">
+<meta property="og:image" content="https://event.learninge.co.kr/assets/characters/ini.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Jua&family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/lp_event.css?v=20260531a">
+<meta name="theme-color" content="#1F4E79">
+<style>
+  .ny-hero {
+    background: linear-gradient(135deg, #1F4E79 0%, #36C7BD 50%, #FFD700 100%) !important;
+    color: #fff !important;
+    border: 0 !important;
+  }
+  .ny-hero h1 { color: #fff !important; }
+  .ny-hero p { color: rgba(255,255,255,0.9) !important; }
+  .ny-stars {
+    position: absolute; inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+  }
+  .ny-stars span {
+    position: absolute;
+    color: #FFD700;
+    animation: nyTwinkle 3s ease-in-out infinite;
+  }
+  @keyframes nyTwinkle { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; } }
+  .ny-resolution {
+    background: #fff;
+    border-left: 4px solid #FFD700;
+    padding: 14px 16px;
+    margin: 10px 0;
+    border-radius: 8px;
+  }
+  .ny-resolution.checked {
+    background: #F0FFFD;
+    border-left-color: #36C7BD;
+  }
+  .ny-resolution input { margin-right: 10px; transform: scale(1.4); accent-color: #FFD700; }
+  .ny-resolution label { font-family: 'Jua', sans-serif; font-size: 13.5px; cursor: pointer; }
+</style>
+</head>
+<body data-campaign="new_year_2027">
+<div class="ev-frame">
+
+  <header class="ev-header">
+    <a href="/" class="logo" data-track="back_to_hub">←</a>
+    <div class="title">새해 영어 결심</div>
+    <div class="right" id="daysLeft">--</div>
+  </header>
+
+  <!-- Hero -->
+  <div class="ev-hero ev-fade ny-hero" style="position:relative">
+    <div class="ny-stars" aria-hidden="true">
+      <span style="top:10%;left:8%;font-size:14px">✨</span>
+      <span style="top:18%;right:14%;font-size:18px;animation-delay:0.5s">⭐</span>
+      <span style="top:36%;left:20%;font-size:12px;animation-delay:1s">✨</span>
+      <span style="top:48%;right:8%;font-size:16px;animation-delay:1.5s">🌟</span>
+      <span style="top:60%;left:12%;font-size:14px;animation-delay:2s">✨</span>
+    </div>
+    <span class="badge" style="background:#FFD700;color:#0e1326">🎊 2027 새해 영어 결심</span>
+    <h1>새해엔<br><span style="background:linear-gradient(135deg,#FFD700,#FFFFFF);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;font-weight:bold">영어 한 마디 더.</span></h1>
+    <p>매일 30초 · 1년이면 카페·면접·여행 모두. 365일 챌린지 함께해요.</p>
+  </div>
+
+  <!-- 결심 선택 -->
+  <div class="ev-card">
+    <h3>📝 나의 새해 영어 결심</h3>
+    <p>3개까지 골라요. 가입 시 자동 학습 추천에 반영돼요.</p>
+    <div style="margin-top:12px" id="resolutionList">
+      <div class="ny-resolution">
+        <input type="checkbox" id="r1" value="cafe_order"><label for="r1">☕ 카페에서 영어로 주문하기</label>
+      </div>
+      <div class="ny-resolution">
+        <input type="checkbox" id="r2" value="travel_abroad"><label for="r2">✈️ 해외여행에서 길 묻고 답하기</label>
+      </div>
+      <div class="ny-resolution">
+        <input type="checkbox" id="r3" value="work_meeting"><label for="r3">💼 외국인과 업무 미팅 자연스럽게</label>
+      </div>
+      <div class="ny-resolution">
+        <input type="checkbox" id="r4" value="kpop_drama"><label for="r4">🎬 K-드라마·BTS 자막 없이 보기</label>
+      </div>
+      <div class="ny-resolution">
+        <input type="checkbox" id="r5" value="diary"><label for="r5">📔 영어로 하루 한 줄 일기</label>
+      </div>
+      <div class="ny-resolution">
+        <input type="checkbox" id="r6" value="interview"><label for="r6">🎙️ 영어 면접 자신감 갖기</label>
+      </div>
+    </div>
+  </div>
+
+  <!-- 365 챌린지 안내 -->
+  <div class="ev-card" style="background:#FFF8E8;border-color:#FFE4A8">
+    <h3>🏆 365일 챌린지</h3>
+    <div class="ev-card-row" style="padding:8px 0;border-bottom:1px dashed #FFE4A8">
+      <div class="ico" style="background:#FFD70022">🔥</div>
+      <div><b>매일 30초</b> 학습 = 1일 streak 적립</div>
+    </div>
+    <div class="ev-card-row" style="padding:8px 0;border-bottom:1px dashed #FFE4A8">
+      <div class="ico" style="background:#FFD70022">💎</div>
+      <div><b>D30 / D100 / D365</b> 마일스톤 보너스</div>
+    </div>
+    <div class="ev-card-row" style="padding:8px 0;border-bottom:1px dashed #FFE4A8">
+      <div class="ico" style="background:#FFD70022">🎁</div>
+      <div><b>D365 도달 시</b> 5만원 상당 상품권</div>
+    </div>
+    <div class="ev-card-row" style="padding:8px 0">
+      <div class="ico" style="background:#FFD70022">🤝</div>
+      <div><b>친구와 함께</b> 도전 시 보너스 2배</div>
+    </div>
+  </div>
+
+  <!-- 가입 시 즉시 받기 -->
+  <div class="ev-card">
+    <h3>🎁 지금 가입하면 즉시</h3>
+    <p>
+      ✓ 가입 보너스 <b>+2,000L</b> (평소 1,000L의 2배)<br>
+      ✓ 365일 챌린지 자동 등록<br>
+      ✓ 결심에 맞는 페르소나 자동 매칭<br>
+      ✓ 1월 한 달 광고 시청 보너스 2배
+    </p>
+  </div>
+
+  <a class="ev-cta ev-cta-gold ev-pulse" data-track="cta_click" data-meta='{"position":"primary"}' id="ctaSignup" data-signup="new_year_2027" href="#">
+    🎊 2027 새해 영어 시작 (+2,000L)
+  </a>
+  <p style="text-align:center;font-size:11px;color:#6b7588;margin-top:4px">결심 선택 후 1초 가입 · 카카오</p>
+
+  <!-- 후기 -->
+  <div class="ev-card">
+    <h3>📚 작년 365일 챌린저들</h3>
+    <p>"D100 도달 후 영어 미팅이 자연스러워졌어요." <br>— 김민지(31, 회사원) · streak 247일</p>
+    <p style="margin-top:10px">"새해 결심으로 시작했는데, 작년 12월에 D365 달성!" <br>— 박정훈(28, 학생) · 5만원 상품권 수령</p>
+  </div>
+
+  <div class="ev-footer">
+    365일 챌린지는 가입 익일부터 적용.<br>
+    <a href="https://learninge.co.kr/terms.html">이용약관</a>·<a href="https://learninge.co.kr/privacy.html">개인정보</a>
+  </div>
+
+</div>
+
+<script src="/assets/lp_track.js?v=20260531a" defer></script>
+<script>
+(function(){
+  // 결심 선택 → CTA URL에 자동 부착
+  var picked = [];
+  document.querySelectorAll('#resolutionList input[type=checkbox]').forEach(function(cb){
+    cb.onchange = function(){
+      cb.closest('.ny-resolution').classList.toggle('checked', cb.checked);
+      // 3개 초과 시 가장 오래된 선택 해제
+      var checked = Array.from(document.querySelectorAll('#resolutionList input[type=checkbox]:checked'));
+      if (checked.length > 3) {
+        checked[0].checked = false;
+        checked[0].closest('.ny-resolution').classList.remove('checked');
+      }
+      picked = Array.from(document.querySelectorAll('#resolutionList input[type=checkbox]:checked')).map(function(x){return x.value;});
+      // CTA URL 갱신
+      var base = (window.LP_EVENT ? LP_EVENT.signupUrl('new_year_2027') : 'https://learninge.co.kr/login.html');
+      var url = base + (base.indexOf('?')>=0?'&':'?') + 'resolutions=' + encodeURIComponent(picked.join(','));
+      document.getElementById('ctaSignup').setAttribute('href', url);
+      if (window.LP_EVENT) LP_EVENT.track('resolution_pick', { value: cb.value, total: picked.length });
+    };
+  });
+
+  // 12/31까지 남은 일수
+  var ENDS = new Date('2027-01-03T23:59:59+09:00').getTime();
+  function tickDays(){
+    var diff = ENDS - Date.now();
+    if (diff <= 0) { document.getElementById('daysLeft').textContent = '연장'; return; }
+    var d = Math.floor(diff / 86400000);
+    document.getElementById('daysLeft').textContent = d + '일';
+  }
+  tickDays(); setInterval(tickDays, 60000);
+})();
+</script>
+
+</body></html>

@@ -72,6 +72,48 @@
       "bonus_coins": 500,
       "hero_color": "#52C3EA",
       "tags": ["휴면", "복귀", "푸시"]
+    },
+    {
+      "id": "blackfriday_2026",
+      "page": "blackfriday.html",
+      "status": "scheduled",
+      "title": "🛍️ 블랙프라이데이 — 멤버십 70% OFF",
+      "subtitle": "1년에 단 5일",
+      "starts_at": "2026-11-28T00:00:00+09:00",
+      "ends_at": "2026-12-02T23:59:59+09:00",
+      "persona": "all",
+      "copy_pattern": "할인 한정",
+      "bonus_coins": 0,
+      "hero_color": "#0e1326",
+      "tags": ["BF", "70%", "연간"]
+    },
+    {
+      "id": "new_year_2027",
+      "page": "new-year.html",
+      "status": "scheduled",
+      "title": "🎊 새해 영어 결심 — 365일 챌린지",
+      "subtitle": "매일 30초 · 1년이면 카페·면접·여행 모두",
+      "starts_at": "2026-12-24T00:00:00+09:00",
+      "ends_at": "2027-01-31T23:59:59+09:00",
+      "persona": "ini",
+      "copy_pattern": "결심·목표",
+      "bonus_coins": 2000,
+      "hero_color": "#1F4E79",
+      "tags": ["새해", "365일", "결심"]
+    },
+    {
+      "id": "valentine_2027",
+      "page": "valentine.html",
+      "status": "scheduled",
+      "title": "💝 발렌타인 함께 — 둘 다 +2,000L",
+      "subtitle": "연인·친구·가족 동반 가입 한정 · 2/12-2/15",
+      "starts_at": "2027-02-12T00:00:00+09:00",
+      "ends_at": "2027-02-15T23:59:59+09:00",
+      "persona": "helli",
+      "copy_pattern": "동반·관계",
+      "bonus_coins": 2000,
+      "hero_color": "#F68EA2",
+      "tags": ["발렌타인", "동반", "관계"]
     }
   ],
   "share_links": {

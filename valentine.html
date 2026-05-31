@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>💝 발렌타인 · 둘이 함께 영어 — 액션영어</title>
+<meta name="description" content="연인·친구·가족과 함께 가입하면 둘 다 +2,000L. 2/12-2/15 한정. 영어 데이트·여행 시나리오 무료 잠금 해제.">
+<meta property="og:title" content="💝 발렌타인 · 함께 영어 시작">
+<meta property="og:description" content="연인·친구·가족과 동반 가입 — 둘 다 +2,000L · 2/12-2/15 한정">
+<meta property="og:image" content="https://event.learninge.co.kr/assets/characters/helli.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Jua&family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/lp_event.css?v=20260531a">
+<meta name="theme-color" content="#F68EA2">
+<style>
+  body { background: linear-gradient(180deg, #FFF0F4 0%, #F5F7FA 60%); }
+  .vt-frame { background: transparent; }
+  .vt-hero {
+    background: linear-gradient(135deg, #F68EA2 0%, #FFD700 100%) !important;
+    border-color: #F68EA2 !important;
+    color: #fff !important;
+  }
+  .vt-hero h1 { color: #fff !important; }
+  .vt-hero p { color: rgba(255,255,255,0.95) !important; }
+  .vt-hearts {
+    position: absolute; inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+  }
+  .vt-hearts span {
+    position: absolute; font-size: 20px; opacity: 0.55;
+    animation: vtFloat 4s ease-in-out infinite;
+  }
+  @keyframes vtFloat {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-12px) rotate(15deg); }
+  }
+  .vt-pair {
+    display: grid; grid-template-columns: 1fr 50px 1fr; gap: 8px; align-items: center;
+    margin: 18px 16px 8px;
+  }
+  .vt-pair-card {
+    background: #fff;
+    border: 2px solid #F68EA2;
+    border-radius: 18px;
+    padding: 14px 8px;
+    text-align: center;
+  }
+  .vt-pair-card.you { border-color: #FFD700; }
+  .vt-pair-card .label {
+    font-family: 'Jua', sans-serif;
+    font-size: 11.5px;
+    color: #6b7588;
+  }
+  .vt-pair-card .name {
+    font-family: 'Black Han Sans', sans-serif;
+    font-size: 16px;
+    margin: 4px 0;
+  }
+  .vt-pair-card input {
+    width: 100%;
+    padding: 6px 8px;
+    border: 1px solid #E6E9EF;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 13px;
+  }
+  .vt-pair-connector {
+    text-align: center;
+    font-size: 28px;
+    color: #F68EA2;
+  }
+  .vt-bonus-display {
+    background: linear-gradient(135deg, #FFF8E8, #FFEEF4);
+    border: 1.5px solid #FFE4A8;
+    border-radius: 18px;
+    padding: 16px;
+    margin: 8px 16px;
+    text-align: center;
+  }
+  .vt-bonus-display .bonus-num {
+    font-family: 'Black Han Sans', sans-serif;
+    font-size: 32px;
+    color: #B8860B;
+  }
+</style>
+</head>
+<body data-campaign="valentine_2027">
+<div class="ev-frame vt-frame">
+
+  <header class="ev-header">
+    <a href="/" class="logo" data-track="back_to_hub">←</a>
+    <div class="title">발렌타인 함께</div>
+    <div class="right" id="cdSmall">--</div>
+  </header>
+
+  <div class="ev-hero ev-fade vt-hero" style="position:relative">
+    <div class="vt-hearts" aria-hidden="true">
+      <span style="top:14%;left:8%">💝</span>
+      <span style="top:22%;right:14%;animation-delay:0.6s">💞</span>
+      <span style="top:40%;left:22%;animation-delay:1.2s">💕</span>
+      <span style="top:56%;right:10%;animation-delay:1.8s">💗</span>
+      <span style="top:70%;left:14%;animation-delay:2.4s">💝</span>
+    </div>
+    <span class="badge" style="background:#fff;color:#F68EA2">💝 발렌타인 한정 · 4일</span>
+    <h1>둘이 함께라면<br><span style="background:linear-gradient(135deg,#fff,#FFD700);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;font-weight:bold">영어가 데이트가 돼요.</span></h1>
+    <p>연인·친구·가족 누구든 함께 시작하면 <b>둘 다 +2,000L</b></p>
+  </div>
+
+  <!-- Countdown -->
+  <div class="ev-countdown" id="countdown">
+    <div class="unit"><div class="num" id="cdD">--</div><div class="lbl">일</div></div>
+    <div class="unit"><div class="num" id="cdH">--</div><div class="lbl">시간</div></div>
+    <div class="unit"><div class="num" id="cdM">--</div><div class="lbl">분</div></div>
+    <div class="unit"><div class="num" id="cdS">--</div><div class="lbl">초</div></div>
+  </div>
+
+  <!-- Pair input -->
+  <div class="vt-pair">
+    <div class="vt-pair-card you">
+      <div class="label">나</div>
+      <input type="text" id="myName" placeholder="내 이름" maxlength="20" autocomplete="off">
+    </div>
+    <div class="vt-pair-connector">💝</div>
+    <div class="vt-pair-card">
+      <div class="label">함께할 사람</div>
+      <input type="text" id="partnerName" placeholder="이름" maxlength="20" autocomplete="off">
+    </div>
+  </div>
+
+  <!-- 보너스 시각화 -->
+  <div class="vt-bonus-display">
+    <div style="font-family:Jua,sans-serif;font-size:13px;color:#6b7588">함께 가입 시 받을 보너스</div>
+    <div class="bonus-num">+4,000L</div>
+    <div style="font-size:12px;color:#6b7588">(둘 다 2,000L씩 즉시 적립)</div>
+  </div>
+
+  <!-- 발렌타인 시나리오 잠금해제 -->
+  <div class="ev-card">
+    <h3>🎬 발렌타인 한정 — 무료 잠금해제</h3>
+    <p style="margin-top:6px">평소 LV 4+ 회원만 쓰는 시나리오를 누구나 무료로:</p>
+    <div class="ev-card-row" style="padding:8px 0;border-bottom:1px dashed #E6E9EF">
+      <div class="ico" style="background:#F68EA222">💌</div>
+      <div><b>데이트 영어</b> · 처음 만남부터 깊은 대화</div>
+    </div>
+    <div class="ev-card-row" style="padding:8px 0;border-bottom:1px dashed #E6E9EF">
+      <div class="ico" style="background:#FFD70022">✈️</div>
+      <div><b>커플 여행</b> · 해외여행 함께 가는 시나리오</div>
+    </div>
+    <div class="ev-card-row" style="padding:8px 0">
+      <div class="ico" style="background:#36C7BD22">🎁</div>
+      <div><b>선물·이벤트</b> · 깜짝 발표·고백 표현</div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <a class="ev-cta ev-cta-gold" data-track="cta_click" data-meta='{"position":"primary"}' id="ctaSignup" data-signup="valentine_2027" href="#">
+    💝 함께 시작 · 둘 다 +2,000L
+  </a>
+  <p style="text-align:center;font-size:11px;color:#6b7588;margin-top:4px">상대방이 가입 안 했어도 OK · 가입 후 7일 내 합류만 하면 적용</p>
+
+  <!-- 공유 -->
+  <div class="ev-card" style="background:#FFEEF4;border-color:#F68EA2">
+    <h3>💌 함께할 사람에게 카톡 보내기</h3>
+    <p style="margin:8px 0">"우리 같이 영어 시작할래? 둘 다 보너스 받아!"</p>
+    <button class="ev-cta sub" data-track="share_partner" onclick="EVT.invite()" style="background:#fff;border-color:#F68EA2;color:#F68EA2">
+      🔗 함께할 사람에게 링크 공유
+    </button>
+  </div>
+
+  <!-- 작년 데이터 -->
+  <div class="ev-card">
+    <h3>📊 작년 발렌타인 함께 가입</h3>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;text-align:center;margin-top:10px">
+      <div><div style="font-family:'Black Han Sans',sans-serif;font-size:22px;color:#F68EA2">1,247</div><div style="font-size:10.5px;color:#6b7588">함께 가입쌍</div></div>
+      <div><div style="font-family:'Black Han Sans',sans-serif;font-size:22px;color:#F68EA2">85%</div><div style="font-size:10.5px;color:#6b7588">D7 retention</div></div>
+      <div><div style="font-family:'Black Han Sans',sans-serif;font-size:22px;color:#F68EA2">2.4M</div><div style="font-size:10.5px;color:#6b7588">총 L코인 적립</div></div>
+    </div>
+  </div>
+
+  <div class="ev-footer">
+    이 보너스는 2/12 ~ 2/15 한정. 함께 가입 후 7일 내 적용.<br>
+    <a href="https://learninge.co.kr/terms.html">이용약관</a>·<a href="https://learninge.co.kr/privacy.html">개인정보</a>
+  </div>
+
+</div>
+
+<script src="/assets/lp_track.js?v=20260531a" defer></script>
+<script>
+window.EVT = (function(){
+  // CTA URL 동적 생성 (이름 포함)
+  function updateCta(){
+    var me = (document.getElementById('myName').value || '').trim();
+    var partner = (document.getElementById('partnerName').value || '').trim();
+    var base = (window.LP_EVENT ? LP_EVENT.signupUrl('valentine_2027') : 'https://learninge.co.kr/login.html');
+    var url = base;
+    if (me) url += (url.indexOf('?')>=0?'&':'?') + 'nickname=' + encodeURIComponent(me);
+    if (partner) url += '&partner=' + encodeURIComponent(partner);
+    document.getElementById('ctaSignup').setAttribute('href', url);
+  }
+  document.getElementById('myName').addEventListener('input', updateCta);
+  document.getElementById('partnerName').addEventListener('input', updateCta);
+  updateCta();
+
+  // Countdown
+  var ENDS = new Date('2027-02-15T23:59:59+09:00').getTime();
+  function tick(){
+    var diff = ENDS - Date.now();
+    if (diff <= 0) {
+      document.getElementById('countdown').innerHTML = '<div style="text-align:center;font-family:Jua,sans-serif;color:#F68EA2;padding:20px">이벤트 종료</div>';
+      return;
+    }
+    var d = Math.floor(diff / 86400000);
+    var h = Math.floor((diff % 86400000) / 3600000);
+    var m = Math.floor((diff % 3600000) / 60000);
+    var s = Math.floor((diff % 60000) / 1000);
+    document.getElementById('cdD').textContent = String(d).padStart(2,'0');
+    document.getElementById('cdH').textContent = String(h).padStart(2,'0');
+    document.getElementById('cdM').textContent = String(m).padStart(2,'0');
+    document.getElementById('cdS').textContent = String(s).padStart(2,'0');
+    document.getElementById('cdSmall').textContent = d + '일';
+  }
+  tick(); setInterval(tick, 1000);
+
+  return {
+    invite: function(){
+      var me = (document.getElementById('myName').value || '').trim();
+      var url = 'https://event.learninge.co.kr/valentine.html?from=' + encodeURIComponent(me || 'friend') + '&utm_source=share&utm_medium=user&utm_campaign=valentine_2027';
+      var text = (me ? me + '이/가 ' : '') + '같이 영어 시작하자고 보낸 링크 💝 둘 다 +2,000L → ' + url;
+      if (navigator.share) navigator.share({ title: '발렌타인 함께 영어', text: text, url: url });
+      else { navigator.clipboard.writeText(text); alert('링크가 복사됐어요! 카톡으로 보내세요.'); }
+    }
+  };
+})();
+</script>
+
+</body></html>
