@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>🧑‍🤝‍🧑 30초 페르소나 테스트 · 액션영어</title>
+<meta name="description" content="당신과 어울리는 영어 친구는? 5형제 캐릭터 중 한 명이 매일 30초 영어를 함께해요. 가입 즉시 +1,000L 보너스.">
+<meta property="og:title" content="🧑‍🤝‍🧑 30초 영어 친구 매칭 테스트">
+<meta property="og:description" content="테니·비기·토리·이니·헬리 — 당신의 영어 친구는?">
+<meta property="og:image" content="https://event.learninge.co.kr/assets/characters/teni.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Jua&family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/lp_event.css?v=20260531a">
+<meta name="theme-color" content="#36C7BD">
+<style>
+  .pm-question {
+    margin: 16px;
+    padding: 18px;
+    background: #fff;
+    border: 1px solid #E6E9EF;
+    border-radius: 18px;
+    box-shadow: 0 6px 14px rgba(31,78,121,0.06);
+  }
+  .pm-q-text {
+    font-family: 'Jua', sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 14px;
+  }
+  .pm-options {
+    display: grid;
+    gap: 8px;
+  }
+  .pm-opt {
+    text-align: left;
+    padding: 12px 14px;
+    background: #F5F7FA;
+    border: 1.5px solid #E6E9EF;
+    border-radius: 12px;
+    font-family: 'Pretendard', sans-serif;
+    font-size: 13.5px;
+    color: #0e1326;
+    line-height: 1.5;
+    transition: all 0.12s ease;
+  }
+  .pm-opt:hover { border-color: #FFD700; background: #FFF8E8; }
+  .pm-opt.picked { border-color: #1F4E79; background: #E8F0F7; }
+  .pm-progress {
+    height: 6px;
+    background: #E6E9EF;
+    border-radius: 999px;
+    margin: 0 16px 8px;
+    overflow: hidden;
+  }
+  .pm-progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #FFD700, #5BFFEE);
+    transition: width 0.3s ease;
+  }
+  .pm-result {
+    text-align: center;
+    padding: 28px 20px;
+    background: linear-gradient(180deg, #FFF8E8 0%, #FFFFFF 100%);
+    border: 1px solid #FFE4A8;
+    border-radius: 24px;
+    margin: 16px;
+  }
+  .pm-result-img {
+    width: 140px; height: 140px;
+    border-radius: 50%;
+    margin: 0 auto 12px;
+    padding: 4px;
+    border: 3px solid #FFD700;
+    object-fit: cover; object-position: top center;
+  }
+  .pm-result-name {
+    font-family: 'Black Han Sans', sans-serif;
+    font-size: 28px;
+    margin: 6px 0;
+    letter-spacing: 1px;
+  }
+  .pm-result-tag {
+    font-size: 13px;
+    color: #6b7588;
+    margin-bottom: 16px;
+  }
+  .pm-result-quote {
+    background: rgba(255,215,0,0.15);
+    padding: 12px 14px;
+    border-radius: 12px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #0e1326;
+    margin: 12px 0;
+  }
+</style>
+</head>
+<body data-campaign="persona_match_2026">
+<div class="ev-frame">
+
+  <header class="ev-header">
+    <a href="/" class="logo" data-track="back_to_hub">←</a>
+    <div class="title">페르소나 매칭</div>
+    <div class="right" id="stepLabel">1 / 5</div>
+  </header>
+
+  <!-- Hero (Intro 단계만) -->
+  <div id="introScreen">
+    <div class="ev-hero ev-fade">
+      <span class="badge" style="background:#36C7BD;color:#fff">🧑‍🤝‍🧑 30초 테스트</span>
+      <h1>당신과 어울리는<br><span class="g">영어 친구는?</span></h1>
+      <p>5개 질문 · 30초 · 답변에 따라 매일 학습 추천이 달라져요</p>
+      <svg class="deco deco-tl" width="22" height="22" viewBox="0 0 22 22"><path fill="#FFD700" d="M11 0l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/></svg>
+    </div>
+
+    <div style="display:flex;justify-content:center;gap:6px;margin:8px 0">
+      <img src="/assets/characters/teni.png"  alt="" style="width:50px;height:50px;border-radius:50%;border:2px solid #36C7BD;object-fit:cover;object-position:top center">
+      <img src="/assets/characters/bigi.png"  alt="" style="width:50px;height:50px;border-radius:50%;border:2px solid #FF9A2E;object-fit:cover;object-position:top center">
+      <img src="/assets/characters/tori.png"  alt="" style="width:50px;height:50px;border-radius:50%;border:2px solid #52C3EA;object-fit:cover;object-position:top center">
+      <img src="/assets/characters/ini.png"   alt="" style="width:50px;height:50px;border-radius:50%;border:2px solid #F68EA2;object-fit:cover;object-position:top center">
+      <img src="/assets/characters/helli.png" alt="" style="width:50px;height:50px;border-radius:50%;border:2px solid #FFD700;object-fit:cover;object-position:top center">
+    </div>
+
+    <button class="ev-cta" data-track="cta_click" data-meta='{"position":"start"}' onclick="PM.start()">
+      테스트 시작 →
+    </button>
+
+    <div class="ev-card">
+      <h3>🎁 테스트 끝까지 풀면</h3>
+      <p>→ 결과 친구와 함께 영어 시작 시 <b>+1,000L</b> 가입 보너스 추가</p>
+    </div>
+  </div>
+
+  <!-- Question 화면 (동적 렌더) -->
+  <div id="quizScreen" style="display:none">
+    <div class="pm-progress"><div class="pm-progress-fill" id="pmFill" style="width:20%"></div></div>
+    <div class="pm-question ev-fade" id="pmQ"></div>
+  </div>
+
+  <!-- Result 화면 -->
+  <div id="resultScreen" style="display:none">
+    <div class="pm-result ev-fade">
+      <img id="pmImg" class="pm-result-img" src="/assets/characters/teni.png" alt="">
+      <div class="pm-result-name" id="pmName">테니</div>
+      <div class="pm-result-tag" id="pmTag">친절·카페·인사</div>
+      <div class="pm-result-quote" id="pmQuote">"안녕! 매일 30초만 같이 영어 해요."</div>
+      <button class="ev-cta ev-cta-gold" id="pmCta" data-track="cta_click" data-meta='{"position":"result_cta"}'>
+        이 친구와 함께 시작 → +1,000L
+      </button>
+      <button class="ev-cta sub" data-track="cta_click" data-meta='{"position":"share"}' onclick="PM.share()">
+        🔗 결과 친구에게 공유
+      </button>
+      <button class="ev-cta sub" data-track="restart" onclick="PM.restart()" style="margin-top:4px">
+        다시 풀어보기
+      </button>
+    </div>
+  </div>
+
+  <div class="ev-footer">
+    이 테스트는 학습 추천 페르소나 매칭용입니다.<br>
+    <a href="https://learninge.co.kr/terms.html">이용약관</a>·<a href="https://learninge.co.kr/privacy.html">개인정보</a>
+  </div>
+
+</div>
+
+<script src="/assets/lp_track.js?v=20260531a" defer></script>
+<script>
+window.PM = (function () {
+  // 5개 질문 — 각 선택지가 5형제 점수에 가중치
+  // 점수: teni / bigi / tori / ini / helli
+  var Q = [
+    {
+      text: '영어로 가장 먼저 하고 싶은 건?',
+      opts: [
+        { text: '☕ 카페·식당에서 자연스럽게 주문',         w: [3, 0, 1, 0, 1] },
+        { text: '🏃 운동·여행에서 액션·지시 표현',           w: [0, 3, 0, 0, 1] },
+        { text: '💼 회사·미팅에서 정중하게 말하기',          w: [0, 0, 3, 1, 0] },
+        { text: '📔 일기·감정을 영어로 짧게 쓰기',           w: [0, 0, 0, 3, 0] },
+        { text: '🎤 K-pop·드라마·여행 콘텐츠 즐기기',         w: [0, 0, 0, 0, 3] }
+      ]
+    },
+    {
+      text: '하루 중 학습할 시간은?',
+      opts: [
+        { text: '☀️ 아침 출근·등교 길',                      w: [2, 1, 1, 0, 0] },
+        { text: '🍱 점심·티타임 짧게',                        w: [2, 1, 0, 0, 1] },
+        { text: '🌆 퇴근·집 가는 길',                         w: [0, 1, 2, 1, 1] },
+        { text: '🌙 잠자기 전 차분히',                        w: [0, 0, 0, 3, 0] },
+        { text: '⏰ 시간 정하기 어려워요',                    w: [1, 1, 1, 0, 1] }
+      ]
+    },
+    {
+      text: '영어를 즐기는 분위기는?',
+      opts: [
+        { text: '😊 친근하고 부담 없게',                       w: [3, 0, 0, 1, 0] },
+        { text: '💪 활기차고 몸 움직이게',                    w: [0, 3, 0, 0, 1] },
+        { text: '🤓 차분하고 논리적으로',                     w: [0, 0, 3, 1, 0] },
+        { text: '💭 마음을 표현하고 위로받게',                 w: [0, 0, 0, 3, 0] },
+        { text: '🎉 신나고 트렌디하게',                        w: [0, 0, 0, 0, 3] }
+      ]
+    },
+    {
+      text: '가장 어려운 영어 상황?',
+      opts: [
+        { text: '간단한 인사·질문조차 입이 안 떨어져요',         w: [3, 0, 0, 0, 0] },
+        { text: '몸으로는 알겠는데 단어가 안 나와요',           w: [0, 3, 0, 0, 0] },
+        { text: '이메일·보고서를 영어로 쓰기',                   w: [0, 0, 3, 1, 0] },
+        { text: '내 감정을 영어로 표현하기',                    w: [0, 0, 0, 3, 0] },
+        { text: '외국인 친구와 자유롭게 떠들기',                 w: [1, 0, 0, 0, 3] }
+      ]
+    },
+    {
+      text: '가장 끌리는 보상은?',
+      opts: [
+        { text: '🔥 매일 출석 streak + 칭찬',                 w: [3, 1, 0, 0, 0] },
+        { text: '🏆 주간 리더보드·랭킹',                       w: [0, 2, 1, 0, 1] },
+        { text: '📊 학습 통계·뱃지',                           w: [0, 0, 3, 0, 0] },
+        { text: '💌 친구와 응원·작문 피드백',                  w: [1, 0, 0, 3, 0] },
+        { text: '🎬 K-콘텐츠 시나리오·여행 회화',                w: [0, 0, 0, 0, 3] }
+      ]
+    }
+  ];
+
+  var PERSONAS = {
+    teni:  { name: '테니',  color: '#36C7BD', tag: '친절·카페·인사 전문',     quote: '"안녕! 매일 30초만 같이 영어 해요. 오늘은 카페부터?"',         img: '/assets/characters/teni.png' },
+    bigi:  { name: '비기',  color: '#FF9A2E', tag: 'TPR·운동·여행 전문',     quote: '"몸으로 익히는 영어! 한 동작에 한 문장 가요!"',               img: '/assets/characters/bigi.png' },
+    tori:  { name: '토리',  color: '#52C3EA', tag: '업무·이메일·정중함 전문', quote: '"오늘 미팅, 한 문장이면 충분해요. 차근차근 가요."',          img: '/assets/characters/tori.png' },
+    ini:   { name: '이니',  color: '#F68EA2', tag: '감정·작문·일기 전문',     quote: '"오늘 어땠어요? 한 줄 영어 일기 같이 써봐요."',              img: '/assets/characters/ini.png' },
+    helli: { name: '헬리',  color: '#FFD700', tag: 'K-콘텐츠·여행·관광 전문', quote: '"BTS 노래 가사부터? 아니면 여행 영어? 골라봐요!"',           img: '/assets/characters/helli.png' }
+  };
+
+  var state = { i: 0, scores: { teni: 0, bigi: 0, tori: 0, ini: 0, helli: 0 }, result: null };
+
+  function pickWinner() {
+    var best = 'teni', bestScore = -1;
+    Object.keys(state.scores).forEach(function (k) {
+      if (state.scores[k] > bestScore) { bestScore = state.scores[k]; best = k; }
+    });
+    return best;
+  }
+
+  function renderQuestion() {
+    var q = Q[state.i];
+    var stepEl = document.getElementById('stepLabel');
+    stepEl.textContent = (state.i + 1) + ' / ' + Q.length;
+    document.getElementById('pmFill').style.width = ((state.i + 1) / Q.length * 100) + '%';
+    var html = '<div class="pm-q-text">Q' + (state.i + 1) + '. ' + q.text + '</div><div class="pm-options">';
+    q.opts.forEach(function (o, idx) {
+      html += '<button class="pm-opt" data-idx="' + idx + '">' + o.text + '</button>';
+    });
+    html += '</div>';
+    document.getElementById('pmQ').innerHTML = html;
+    document.querySelectorAll('.pm-opt').forEach(function (b) {
+      b.onclick = function () {
+        var idx = Number(b.getAttribute('data-idx'));
+        var w = q.opts[idx].w;
+        var keys = ['teni', 'bigi', 'tori', 'ini', 'helli'];
+        keys.forEach(function (k, i) { state.scores[k] += w[i]; });
+        if (window.LP_EVENT) LP_EVENT.track('persona_answer', { q: state.i + 1, opt: idx });
+        state.i++;
+        if (state.i >= Q.length) showResult();
+        else renderQuestion();
+      };
+    });
+  }
+
+  function showResult() {
+    var winner = pickWinner();
+    state.result = winner;
+    var p = PERSONAS[winner];
+    document.getElementById('quizScreen').style.display = 'none';
+    document.getElementById('resultScreen').style.display = 'block';
+    document.getElementById('pmImg').src = p.img;
+    document.getElementById('pmImg').style.borderColor = p.color;
+    document.getElementById('pmName').textContent = p.name;
+    document.getElementById('pmTag').textContent = p.tag;
+    document.getElementById('pmQuote').innerHTML = p.quote;
+    var cta = document.getElementById('pmCta');
+    cta.setAttribute('data-meta', JSON.stringify({ result: winner }));
+    // 가입 URL: persona를 query에 부착 → 가입 후 자동 페르소나 설정
+    var signupUrl = (window.LP_EVENT ? LP_EVENT.signupUrl('persona_match_2026') : 'https://learninge.co.kr/login.html');
+    signupUrl += (signupUrl.indexOf('?') >= 0 ? '&' : '?') + 'persona=' + winner;
+    cta.setAttribute('href', signupUrl);
+    cta.onclick = function () {
+      if (window.LP_EVENT) LP_EVENT.track('persona_result_cta', { result: winner });
+      // setAttribute 로 변경된 href를 그대로 따라감 (default behavior)
+    };
+    try { localStorage.setItem('lp_persona_test_result', winner); } catch (e) {}
+    if (window.LP_EVENT) LP_EVENT.track('persona_result', { result: winner, scores: state.scores });
+  }
+
+  return {
+    start: function () {
+      document.getElementById('introScreen').style.display = 'none';
+      document.getElementById('quizScreen').style.display = 'block';
+      renderQuestion();
+      if (window.LP_EVENT) LP_EVENT.track('quiz_start');
+    },
+    restart: function () {
+      state.i = 0; state.scores = { teni: 0, bigi: 0, tori: 0, ini: 0, helli: 0 }; state.result = null;
+      document.getElementById('resultScreen').style.display = 'none';
+      document.getElementById('introScreen').style.display = 'block';
+      document.getElementById('stepLabel').textContent = '1 / 5';
+    },
+    share: function () {
+      if (!state.result) return;
+      var p = PERSONAS[state.result];
+      var url = 'https://event.learninge.co.kr/persona-match.html?utm_source=share&utm_medium=user&utm_campaign=persona_match_2026';
+      var text = '내 영어 친구는 ' + p.name + '! 너도 테스트해봐 👉 ' + url;
+      if (navigator.share) {
+        navigator.share({ title: '내 영어 친구는 ' + p.name, text: text, url: url }).then(function () {
+          if (window.LP_EVENT) LP_EVENT.track('share_native', { result: state.result });
+        });
+      } else {
+        navigator.clipboard.writeText(text).then(function () {
+          alert('링크가 복사됐어요! 친구에게 붙여 넣어요.');
+          if (window.LP_EVENT) LP_EVENT.track('share_clipboard', { result: state.result });
+        });
+      }
+    }
+  };
+})();
+</script>
+
+</body></html>

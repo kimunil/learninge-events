@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>💎 첫 결제 50% 할인 · 액션영어</title>
+<meta name="description" content="가입 후 7일 내 한 번. 첫 결제 50% 할인 + L코인 5,000L 보너스. 액션영어.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Jua&family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/lp_event.css?v=20260531a">
+<meta name="theme-color" content="#FF9A2E">
+</head>
+<body data-campaign="first_purchase_50">
+<div class="ev-frame">
+
+  <header class="ev-header">
+    <a href="/" class="logo" data-track="back_to_hub">←</a>
+    <div class="title">첫 결제 50% 할인</div>
+    <div class="right" id="cdSmall">--:--</div>
+  </header>
+
+  <div class="ev-hero ev-fade">
+    <span class="badge" style="background:#FF9A2E;color:#fff">💎 1회 한정</span>
+    <h1>가입 후 7일,<br><span class="g">단 한 번의 할인.</span></h1>
+    <p>모든 충전·멤버십 결제가 50% — 그 후엔 정상가로만 적용돼요.</p>
+  </div>
+
+  <div class="ev-card" style="background:linear-gradient(180deg,#FFF8E8,#FFFFFF)">
+    <h3>⏰ 남은 시간</h3>
+    <div class="ev-countdown">
+      <div class="unit"><div class="num" id="cdH">--</div><div class="lbl">시간</div></div>
+      <div class="unit"><div class="num" id="cdM">--</div><div class="lbl">분</div></div>
+      <div class="unit"><div class="num" id="cdS">--</div><div class="lbl">초</div></div>
+    </div>
+    <p style="text-align:center;font-size:11.5px;color:#6b7588;margin-top:8px">가입 시점으로부터 168시간 후 자동 만료. 1회 사용 후 소진.</p>
+  </div>
+
+  <!-- 충전 옵션 (50% 적용가) -->
+  <div style="margin:18px 16px 6px;font-family:Jua,sans-serif;font-size:15px">충전 옵션 (50% 적용가)</div>
+  <div class="ev-price" style="padding:0 16px">
+    <div class="ev-price-box">
+      <div class="tier">라이트</div>
+      <div class="price">950원</div>
+      <div class="old">1,900원</div>
+      <div class="coin">4,900L</div>
+    </div>
+    <div class="ev-price-box featured">
+      <div class="tier">스탠다드</div>
+      <div class="price">1,950원</div>
+      <div class="old">3,900원</div>
+      <div class="coin">9,900L<br>+1,000L 보너스</div>
+    </div>
+    <div class="ev-price-box">
+      <div class="tier">베스트</div>
+      <div class="price">3,950원</div>
+      <div class="old">7,900원</div>
+      <div class="coin">19,900L<br>+5,000L 보너스</div>
+    </div>
+  </div>
+
+  <!-- 멤버십 -->
+  <div class="ev-card" style="margin-top:18px">
+    <h3>💎 또는 프리미엄 멤버십 (월 9,900원 → 4,950원)</h3>
+    <p style="margin-top:6px">
+      ✓ L코인 무제한 · 광고 X<br>
+      ✓ AI 회화 무제한 · 우선 응답<br>
+      ✓ 신규 시나리오 24시간 먼저<br>
+      ✓ 7일 무료 체험 → 자동 갱신 (언제든 취소 가능)
+    </p>
+  </div>
+
+  <!-- Primary CTA -->
+  <a class="ev-cta ev-cta-gold" data-track="cta_click" data-meta='{"position":"primary"}' data-signup="first_purchase_50" href="#">
+    💎 50% 할인으로 시작 →
+  </a>
+  <p style="text-align:center;font-size:11px;color:#6b7588;margin-top:4px">결제 페이지로 이동 · 정상가로는 언제든 시작 가능</p>
+
+  <!-- 안심 카피 -->
+  <div class="ev-card" style="background:#F0FFFD;border-color:#5BFFEE">
+    <h3>🤝 부담 없이 시작</h3>
+    <p>
+      · <b>오늘 광고 1번이면 충분해요</b> — 결제 없이도 학습 가능<br>
+      · <b>언제든 취소</b> — 1탭으로 멤버십 해지<br>
+      · <b>7일 미사용 시 환불</b> — 자동 처리<br>
+      · <b>친구와 함께</b> 시작하면 추가 +1,000L
+    </p>
+  </div>
+
+  <div class="ev-footer">
+    이 할인은 가입 후 7일 내 1회 한정. 결제 완료 시 자동 적용.<br>
+    <a href="https://learninge.co.kr/terms.html">이용약관</a>·<a href="https://learninge.co.kr/privacy.html">개인정보</a>
+  </div>
+
+</div>
+
+<script src="/assets/lp_track.js?v=20260531a" defer></script>
+<script>
+// 카운트다운 — 가입 시점 기준 168시간 (URL 파라미터 ?signedUpAt=ISO 지원, 없으면 7일 가정)
+(function(){
+  var q = new URLSearchParams(location.search);
+  var signedUpAt = q.get('signedUpAt');
+  var ENDS;
+  if (signedUpAt) {
+    ENDS = new Date(signedUpAt).getTime() + 7 * 86400000;
+  } else {
+    // 가입 정보 없을 시: localStorage 또는 7일 후로 기본
+    var stored = null;
+    try { stored = localStorage.getItem('lp_signup_at'); } catch (e) {}
+    if (stored) ENDS = Number(stored) + 7 * 86400000;
+    else ENDS = Date.now() + 7 * 86400000;
+  }
+  var elH=document.getElementById('cdH'), elM=document.getElementById('cdM'), elS=document.getElementById('cdS');
+  var elSmall=document.getElementById('cdSmall');
+  function tick(){
+    var diff = ENDS - Date.now();
+    if (diff <= 0) {
+      elH.textContent='00'; elM.textContent='00'; elS.textContent='00';
+      elSmall.textContent='종료';
+      return;
+    }
+    var h = Math.floor(diff / 3600000);
+    var m = Math.floor((diff % 3600000) / 60000);
+    var s = Math.floor((diff % 60000) / 1000);
+    elH.textContent = String(h).padStart(2,'0');
+    elM.textContent = String(m).padStart(2,'0');
+    elS.textContent = String(s).padStart(2,'0');
+    elSmall.textContent = h + '시간';
+  }
+  tick(); setInterval(tick, 1000);
+})();
+</script>
+
+</body></html>

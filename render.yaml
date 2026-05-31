@@ -1,0 +1,37 @@
+services:
+  - type: web
+    name: learninge-events
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: "."
+    pullRequestPreviewsEnabled: false
+    headers:
+      - path: "/*"
+        name: X-Frame-Options
+        value: SAMEORIGIN
+      - path: "/*"
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: "/*"
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      # 캠페인 페이지는 자주 갱신 → 짧은 캐시
+      - path: "/*.html"
+        name: Cache-Control
+        value: "public, max-age=300, must-revalidate"
+      - path: "/data.json"
+        name: Cache-Control
+        value: "public, max-age=60"
+      - path: "/assets/*"
+        name: Cache-Control
+        value: "public, max-age=86400"
+    routes:
+      - type: rewrite
+        source: /404
+        destination: /index.html
+      - type: rewrite
+        source: /event/:campaign
+        destination: /:campaign.html
+    customDomains:
+      - name: event.learninge.co.kr
+        type: cname

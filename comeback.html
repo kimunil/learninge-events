@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>🌿 다시 만나요 — 복귀 보너스 · 액션영어</title>
+<meta name="description" content="7일 이상 안 보이셨나요? streak 복구권 + 500L 보너스. 한 번만 학습하면 이어서 시작.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Jua&family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/lp_event.css?v=20260531a">
+<meta name="theme-color" content="#52C3EA">
+</head>
+<body data-campaign="comeback_d7">
+<div class="ev-frame">
+
+  <header class="ev-header">
+    <a href="/" class="logo" data-track="back_to_hub">←</a>
+    <div class="title">복귀 보너스</div>
+    <div class="right" id="dayBadge">--</div>
+  </header>
+
+  <!-- Hero — 페르소나 1인칭 카피 -->
+  <div class="ev-hero ev-fade" style="background:linear-gradient(135deg,#FFFFFF 0%,#F0FFFD 100%);border-color:#5BFFEE">
+    <img id="personaImg" src="/assets/characters/teni.png" alt="" style="width:80px;height:80px;border-radius:50%;border:3px solid #FFD700;object-fit:cover;object-position:top center;margin:0 auto 12px;display:block">
+    <span class="badge" style="background:#36C7BD;color:#fff">🌿 복귀 환영</span>
+    <h1 id="heroTitle">어… 어제 안 봤네요?<br><span class="g">테니 기다렸어요!</span></h1>
+    <p id="heroSubtitle">한 번만 학습하면 streak 복구. +500L 보너스도 함께.</p>
+  </div>
+
+  <!-- 보너스 안내 -->
+  <div class="ev-card">
+    <h3>🎁 받을 수 있는 혜택</h3>
+    <div class="ev-card-row" style="padding:8px 0;border-bottom:1px dashed #E6E9EF">
+      <div class="ico" style="background:#FFD70022">🔥</div>
+      <div><b>streak 복구권 1회</b> 사용 가능</div>
+    </div>
+    <div class="ev-card-row" style="padding:8px 0;border-bottom:1px dashed #E6E9EF">
+      <div class="ico" style="background:#36C7BD22">💰</div>
+      <div><b>500L 즉시 적립</b> 첫 로그인 시</div>
+    </div>
+    <div class="ev-card-row" style="padding:8px 0" id="newScenarios">
+      <div class="ico" style="background:#F68EA222">🆕</div>
+      <div><b>신규 시나리오 20개</b> K-콘텐츠·결혼식·면접 등</div>
+    </div>
+  </div>
+
+  <!-- 학습 기록 미리보기 (개인화) -->
+  <div class="ev-card">
+    <h3>📚 마지막에 배운 단어</h3>
+    <p id="lastWord" style="margin-top:6px">로그인 시 마지막 학습 기록을 보여드려요.</p>
+  </div>
+
+  <!-- CTA -->
+  <a class="ev-cta ev-cta-gold ev-pulse" data-track="cta_click" data-meta='{"position":"primary"}' id="primaryCta" href="https://learninge.co.kr/login.html?via=comeback&utm_source=push&utm_medium=comeback&utm_campaign=comeback_d7">
+    🚀 1초에 다시 시작하기
+  </a>
+  <p style="text-align:center;font-size:11.5px;color:#6b7588;margin-top:4px">로그인 후 한 번 학습하면 streak·보너스 자동 적용</p>
+
+  <!-- 가벼운 시작 -->
+  <div class="ev-card" style="background:#FFF8E8;border-color:#FFE4A8">
+    <h3>💡 30초만이면 충분해요</h3>
+    <p>
+      · <b>단어 1개</b>도 streak 인정<br>
+      · <b>TPR 액션 1개</b>도 OK<br>
+      · 하루 30초 · 매일 같은 시간이면 자동 알림
+    </p>
+  </div>
+
+  <div class="ev-footer">
+    이 보너스는 휴면 사용자 한정. 첫 로그인 시 자동 지급.<br>
+    <a href="https://learninge.co.kr/terms.html">이용약관</a>·<a href="https://learninge.co.kr/privacy.html">개인정보</a>
+  </div>
+
+</div>
+
+<script src="/assets/lp_track.js?v=20260531a" defer></script>
+<script>
+(function(){
+  // ?days=7 / 14 / 30 / 60 별 카피 분기
+  var q = new URLSearchParams(location.search);
+  var days = Number(q.get('days') || 7);
+  document.getElementById('dayBadge').textContent = days + '일+';
+
+  // ?persona=teni|bigi|tori|ini|helli — 푸시 발신자 표시
+  var personas = {
+    teni:  { name:'테니',  quote:'어… 어제 안 봤네요? 테니 기다렸어요!',     img:'/assets/characters/teni.png',  color:'#36C7BD' },
+    bigi:  { name:'비기',  quote:'몸이 굳기 전에 한 동작만! 비기랑 다시?',   img:'/assets/characters/bigi.png',  color:'#FF9A2E' },
+    tori:  { name:'토리',  quote:'요즘 이메일 어떻게 쓰셨어요? 토리가 도와요',img:'/assets/characters/tori.png',  color:'#52C3EA' },
+    ini:   { name:'이니',  quote:'오늘 하루 한 줄 적어볼까요? 이니랑요.',    img:'/assets/characters/ini.png',   color:'#F68EA2' },
+    helli: { name:'헬리',  quote:'K-드라마 새로 나온 거 봤어요? 같이 봐요!', img:'/assets/characters/helli.png', color:'#FFD700' }
+  };
+  var pid = q.get('persona');
+  if (!pid) {
+    try { pid = localStorage.getItem('lp_persona') || 'teni'; } catch(e) { pid = 'teni'; }
+  }
+  if (!personas[pid]) pid = 'teni';
+  var p = personas[pid];
+  document.getElementById('personaImg').src = p.img;
+  document.getElementById('personaImg').style.borderColor = p.color;
+  document.getElementById('heroTitle').innerHTML = p.quote.split(' ').slice(0,3).join(' ') + '<br><span class="g">' + p.quote.split(' ').slice(3).join(' ') + '</span>';
+
+  // D+ 일수별 카피 강도
+  if (days >= 30) {
+    document.getElementById('heroSubtitle').textContent = '오랜만이에요. 프리미엄 1주일 무료 + 500L 보너스 함께.';
+    document.getElementById('newScenarios').querySelector('div:nth-child(2)').innerHTML = '<b>프리미엄 7일 무료</b> 체험 자동 적용';
+  } else if (days >= 14) {
+    document.getElementById('heroSubtitle').textContent = '신규 시나리오 20개 + 보너스 500L. 한 번만 학습하면.';
+  }
+
+  // 마지막 단어 — 백엔드 연동 시 표시
+  fetch('https://api.learninge.co.kr/v1/users/me/stats', {
+    headers: { 'Authorization': 'Bearer ' + (localStorage.getItem('lp_v07_token') || localStorage.getItem('lp_token') || '') }
+  }).then(function(r){ if(!r.ok) throw new Error('unauth'); return r.json(); }).then(function(j){
+    if (j && j.lastWord) {
+      document.getElementById('lastWord').innerHTML = '<b>' + j.lastWord + '</b> · ' + (j.lastWordKo||'') + '<br><span style="color:#6b7588;font-size:11.5px">' + (j.daysAgo||days) + '일 전 학습</span>';
+    } else {
+      document.getElementById('lastWord').textContent = '아직 학습 기록이 없어요. 첫 단어부터 시작해요!';
+    }
+  }).catch(function(){
+    document.getElementById('lastWord').textContent = '로그인 후 학습 기록을 보여드려요.';
+  });
+})();
+</script>
+
+</body></html>

@@ -1,0 +1,98 @@
+{
+  "_version": "1.0",
+  "_note": "캠페인 메타데이터 — 마케터가 직접 편집 가능. 신규 캠페인 추가 시 campaigns[]에 push.",
+  "_updated": "2026-05-31",
+  "campaigns": [
+    {
+      "id": "launch_2026_06",
+      "page": "launch.html",
+      "status": "active",
+      "title": "🎉 출시 기념 — 첫 결제 50% 할인",
+      "subtitle": "6월 한 달 단 한 번",
+      "starts_at": "2026-06-01T00:00:00+09:00",
+      "ends_at": "2026-06-30T23:59:59+09:00",
+      "persona": "all",
+      "copy_pattern": "할인 한정",
+      "bonus_coins": 1000,
+      "hero_color": "#FFD700",
+      "tags": ["출시", "할인", "전체"]
+    },
+    {
+      "id": "persona_match_2026",
+      "page": "persona-match.html",
+      "status": "active",
+      "title": "🧑‍🤝‍🧑 30초 페르소나 테스트",
+      "subtitle": "당신과 어울리는 영어 친구는?",
+      "starts_at": "2026-06-01T00:00:00+09:00",
+      "ends_at": null,
+      "persona": "all",
+      "copy_pattern": "페르소나 매칭",
+      "bonus_coins": 500,
+      "hero_color": "#36C7BD",
+      "tags": ["테스트", "캐릭터", "상시"]
+    },
+    {
+      "id": "first_purchase_50",
+      "page": "first-purchase.html",
+      "status": "active",
+      "title": "💎 첫 결제 50% 할인",
+      "subtitle": "가입 후 7일 내 단 1회",
+      "starts_at": "2026-06-01T00:00:00+09:00",
+      "ends_at": null,
+      "persona": "all",
+      "copy_pattern": "할인 한정",
+      "bonus_coins": 0,
+      "hero_color": "#FF9A2E",
+      "tags": ["결제", "할인", "후크"]
+    },
+    {
+      "id": "invite_2026",
+      "page": "invite.html",
+      "status": "active",
+      "title": "🤝 친구 초대 — 둘 다 +1,000L",
+      "subtitle": "내 코드로 친구 가입 시 즉시 적립",
+      "starts_at": "2026-06-01T00:00:00+09:00",
+      "ends_at": null,
+      "persona": "all",
+      "copy_pattern": "사회적 증명",
+      "bonus_coins": 1000,
+      "hero_color": "#F68EA2",
+      "tags": ["초대", "리워드", "상시"]
+    },
+    {
+      "id": "comeback_d7",
+      "page": "comeback.html",
+      "status": "active",
+      "title": "🌿 다시 만나요 — 복귀 보너스",
+      "subtitle": "7일 이상 안 보이셨다면",
+      "starts_at": "2026-06-01T00:00:00+09:00",
+      "ends_at": null,
+      "persona": "all",
+      "copy_pattern": "감정·환영",
+      "bonus_coins": 500,
+      "hero_color": "#52C3EA",
+      "tags": ["휴면", "복귀", "푸시"]
+    }
+  ],
+  "share_links": {
+    "kakao": "https://event.learninge.co.kr/{page}?utm_source=kakao&utm_medium=share&utm_campaign={id}",
+    "instagram_bio": "https://event.learninge.co.kr/{page}?utm_source=instagram&utm_medium=bio&utm_campaign={id}",
+    "youtube_desc": "https://event.learninge.co.kr/{page}?utm_source=youtube&utm_medium=description&utm_campaign={id}",
+    "naver_blog": "https://event.learninge.co.kr/{page}?utm_source=naver&utm_medium=blog&utm_campaign={id}"
+  },
+  "ad_copy_patterns": {
+    "_note": "I. 마케팅 노출의 5종 카피 패턴 (Growth Playbook 참조)",
+    "1_pain_point":   "Sorry, what? 만 3번째… 외국인 앞에서 머릿속 깜깜.",
+    "2_social_proof": "10,000명이 사용 중 · ⭐ 4.8 평점 · 카페에서 영어 한 마디",
+    "3_persona":      "테니·비기·토리·이니·헬리 — 당신과 어울리는 친구는?",
+    "4_gamification": "🔥 7일 연속 = 200L · 친구 초대 = 1,000L · 주간 리더보드 TOP 10",
+    "5_discount":     "📢 출시 기념 — 첫 결제 50% 할인 · 6/30까지"
+  },
+  "personas": {
+    "teni":  { "name": "테니",  "color": "#36C7BD", "tag": "친절·카페·인사",      "img": "/assets/characters/teni.png" },
+    "bigi":  { "name": "비기",  "color": "#FF9A2E", "tag": "TPR·운동·여행",      "img": "/assets/characters/bigi.png" },
+    "tori":  { "name": "토리",  "color": "#52C3EA", "tag": "업무·이메일·정중함",   "img": "/assets/characters/tori.png" },
+    "ini":   { "name": "이니",  "color": "#F68EA2", "tag": "감정·작문·일기",      "img": "/assets/characters/ini.png" },
+    "helli": { "name": "헬리",  "color": "#FFD700", "tag": "K-콘텐츠·여행·관광",   "img": "/assets/characters/helli.png" }
+  }
+}

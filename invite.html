@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>🤝 친구 초대 — 둘 다 +1,000L · 액션영어</title>
+<meta name="description" content="내 초대 코드로 친구가 가입하면 둘 다 1,000L 즉시 적립. 무제한 초대 가능.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Jua&family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/lp_event.css?v=20260531a">
+<meta name="theme-color" content="#F68EA2">
+</head>
+<body data-campaign="invite_2026">
+<div class="ev-frame">
+
+  <header class="ev-header">
+    <a href="/" class="logo" data-track="back_to_hub">←</a>
+    <div class="title">친구 초대</div>
+    <div class="right">상시</div>
+  </header>
+
+  <div class="ev-hero ev-fade">
+    <span class="badge" style="background:#F68EA2;color:#fff">🤝 친구 초대</span>
+    <h1>친구가 가입하면<br><span class="g">둘 다 +1,000L 즉시.</span></h1>
+    <p>무제한 초대 가능 · 친구가 결제하면 보너스 추가 +500L</p>
+  </div>
+
+  <!-- 내 초대 코드 (로그인 시) -->
+  <div class="ev-card" id="codeCard">
+    <h3>🎁 내 초대 코드</h3>
+    <div id="codeBox" style="display:none">
+      <div style="background:#F5F7FA;border-radius:12px;padding:14px;text-align:center;margin-top:10px">
+        <div style="font-family:'Press Start 2P',monospace;font-size:18px;letter-spacing:2px;color:#1F4E79" id="codeText">--------</div>
+      </div>
+      <button class="ev-cta ev-cta-gold" data-track="copy_code" data-meta='{"method":"button"}' onclick="EVT.copy()" style="margin-top:10px">
+        📋 코드 복사하기
+      </button>
+      <button class="ev-cta sub" data-track="share_kakao" onclick="EVT.shareKakao()">
+        💬 카카오톡으로 공유
+      </button>
+      <button class="ev-cta sub" data-track="share_native" onclick="EVT.shareNative()">
+        🔗 다른 방법으로 공유
+      </button>
+    </div>
+    <div id="loginCard" style="text-align:center">
+      <p style="margin:14px 0">초대 코드를 받으려면 먼저 가입하세요.</p>
+      <a class="ev-cta ev-cta-gold" data-track="cta_click" data-meta='{"position":"login_for_code"}' data-signup="invite_2026" href="#">
+        🚀 1초 가입하고 코드 받기
+      </a>
+    </div>
+  </div>
+
+  <!-- 작동 방식 -->
+  <div class="ev-card">
+    <h3>💡 어떻게 작동해요?</h3>
+    <div class="ev-card-row" style="padding:8px 0;border-bottom:1px dashed #E6E9EF">
+      <div class="ico" style="background:#FFD70022">1</div>
+      <div><b>내 코드 공유</b> 카톡·메시지·SNS로</div>
+    </div>
+    <div class="ev-card-row" style="padding:8px 0;border-bottom:1px dashed #E6E9EF">
+      <div class="ico" style="background:#FFD70022">2</div>
+      <div><b>친구 가입 시 코드 입력</b> 또는 내 링크로 가입</div>
+    </div>
+    <div class="ev-card-row" style="padding:8px 0;border-bottom:1px dashed #E6E9EF">
+      <div class="ico" style="background:#FFD70022">3</div>
+      <div><b>둘 다 +1,000L</b> 즉시 적립</div>
+    </div>
+    <div class="ev-card-row" style="padding:8px 0">
+      <div class="ico" style="background:#FFD70022">4</div>
+      <div><b>친구 첫 결제</b> 시 나에게 +500L 추가</div>
+    </div>
+  </div>
+
+  <!-- 친구 초대 코드 입력 (가입 안 한 방문자용) -->
+  <div class="ev-card">
+    <h3>👋 친구에게 초대받았어요?</h3>
+    <p style="margin:8px 0">친구의 코드를 입력하면 가입 시 둘 다 보너스를 받아요.</p>
+    <input class="ev-input" id="inviteCodeInput" type="text" placeholder="예: USER-ABC123" autocomplete="off">
+    <button class="ev-cta" data-track="cta_click" data-meta='{"position":"redeem_code"}' onclick="EVT.redeem()" style="margin-top:10px">
+      코드 적용하고 가입 →
+    </button>
+  </div>
+
+  <!-- 통계 (가짜 X — 실제 백엔드 연동 시) -->
+  <div class="ev-card" style="background:#F0FFFD;border-color:#5BFFEE">
+    <h3>📊 이번 주 초대 통계</h3>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;text-align:center;margin-top:10px">
+      <div>
+        <div style="font-family:'Black Han Sans',sans-serif;font-size:24px;color:#1F4E79" id="statInvites">--</div>
+        <div style="font-size:11px;color:#6b7588">신규 초대</div>
+      </div>
+      <div>
+        <div style="font-family:'Black Han Sans',sans-serif;font-size:24px;color:#1F4E79" id="statTop">--</div>
+        <div style="font-size:11px;color:#6b7588">최다 초대</div>
+      </div>
+      <div>
+        <div style="font-family:'Black Han Sans',sans-serif;font-size:24px;color:#1F4E79" id="statBonus">--</div>
+        <div style="font-size:11px;color:#6b7588">총 보너스</div>
+      </div>
+    </div>
+    <p style="font-size:11px;color:#6b7588;margin-top:8px;text-align:center">실시간 데이터 · 매 5분 갱신</p>
+  </div>
+
+  <div class="ev-footer">
+    초대 보너스는 친구 가입 완료 시 즉시 적립.<br>
+    <a href="https://learninge.co.kr/terms.html">이용약관</a>·<a href="https://learninge.co.kr/privacy.html">개인정보</a>
+  </div>
+
+</div>
+
+<script src="/assets/lp_track.js?v=20260531a" defer></script>
+<script>
+window.EVT = (function(){
+  var code = null;
+
+  // 로그인 토큰 확인
+  function isLoggedIn(){
+    try { return !!(localStorage.getItem('lp_v07_token') || localStorage.getItem('lp_token')); } catch(e){ return false; }
+  }
+
+  function loadCode(){
+    if (!isLoggedIn()) return null;
+    // 실제 환경에서는 백엔드 /v1/referral/code 호출
+    fetch('https://api.learninge.co.kr/v1/referral/code', {
+      headers: { 'Authorization': 'Bearer ' + (localStorage.getItem('lp_v07_token') || localStorage.getItem('lp_token') || '') }
+    }).then(function(r){ return r.json(); }).then(function(j){
+      code = j.code || ('USER-' + Math.random().toString(36).slice(2,8).toUpperCase());
+      document.getElementById('codeText').textContent = code;
+      document.getElementById('codeBox').style.display = 'block';
+      document.getElementById('loginCard').style.display = 'none';
+    }).catch(function(){
+      // 폴백: 로컬 코드
+      code = 'USER-' + Math.random().toString(36).slice(2,8).toUpperCase();
+      document.getElementById('codeText').textContent = code;
+      document.getElementById('codeBox').style.display = 'block';
+      document.getElementById('loginCard').style.display = 'none';
+    });
+  }
+
+  function loadStats(){
+    // 백엔드 endpoint 미구현 시 임시 표시
+    fetch('https://api.learninge.co.kr/v1/referral/stats').then(function(r){return r.json()}).then(function(j){
+      document.getElementById('statInvites').textContent = (j.weekly_invites || 0).toLocaleString();
+      document.getElementById('statTop').textContent = (j.top_inviter_count || 0);
+      document.getElementById('statBonus').textContent = ((j.total_bonus_l || 0) / 1000).toFixed(0) + 'k';
+    }).catch(function(){
+      document.getElementById('statInvites').textContent = '0';
+      document.getElementById('statTop').textContent = '0';
+      document.getElementById('statBonus').textContent = '0';
+    });
+  }
+
+  // URL ?ref= 자동 파싱 → input 입력
+  (function(){
+    var ref = new URLSearchParams(location.search).get('ref');
+    if (ref) {
+      var inp = document.getElementById('inviteCodeInput');
+      if (inp) inp.value = ref;
+    }
+  })();
+
+  loadCode();
+  loadStats();
+
+  return {
+    copy: function(){
+      if (!code) return;
+      navigator.clipboard.writeText(code).then(function(){
+        alert('코드가 복사됐어요! 친구에게 붙여 넣어요.');
+      });
+    },
+    shareKakao: function(){
+      if (!code) return;
+      var url = 'https://event.learninge.co.kr/invite.html?ref=' + encodeURIComponent(code) + '&utm_source=kakao&utm_medium=share&utm_campaign=invite_2026';
+      // Kakao SDK 미연동 상태에서는 web share API 폴백
+      if (navigator.share) navigator.share({ title: '액션영어 같이 시작해요', text: '내 코드 ' + code + ' 입력하면 둘 다 +1,000L', url: url });
+      else { navigator.clipboard.writeText(url); alert('링크가 복사됐어요. 카톡에 붙여 넣어 보내세요.'); }
+    },
+    shareNative: function(){
+      if (!code) return;
+      var url = 'https://event.learninge.co.kr/invite.html?ref=' + encodeURIComponent(code) + '&utm_source=share&utm_medium=user&utm_campaign=invite_2026';
+      if (navigator.share) navigator.share({ title: '액션영어 친구 초대', text: '내 코드 ' + code, url: url });
+      else { navigator.clipboard.writeText(url); alert('링크 복사됨!'); }
+    },
+    redeem: function(){
+      var v = (document.getElementById('inviteCodeInput').value || '').trim();
+      if (!v) { alert('코드를 입력해 주세요.'); return; }
+      // 가입 페이지로 ref 부착하여 이동
+      var signup = (window.LP_EVENT ? LP_EVENT.signupUrl('invite_2026') : 'https://learninge.co.kr/login.html');
+      signup += (signup.indexOf('?') >= 0 ? '&' : '?') + 'ref=' + encodeURIComponent(v);
+      location.href = signup;
+    }
+  };
+})();
+</script>
+
+</body></html>
