@@ -60,13 +60,47 @@
 <script src="/assets/lp_track.js?v=20260531a" defer></script>
 <script>
 (function(){
-  fetch('/data.json?v=20260531a').then(function(r){return r.json()}).then(function(j){
-    var actives = (j.campaigns||[]).filter(function(c){ return c.status === 'active'; });
+  fetch('/data.json?v=20260531b').then(function(r){return r.json()}).then(function(j){
+    var now = Date.now();
+    // 시작일·종료일 기준 자동 status 분기 (data.json의 명시값보다 우선)
+    // - 시작 전: scheduled (회색 안내 + 시작일 카운트다운)
+    // - 진행 중: active (정상 표시)
+    // - 종료: ended (회색 + 아카이브 안내)
+    // - blocked: 운영팀이 명시적으로 막은 경우 (수동 우선)
+    function resolveStatus(c){
+      if (c.status === 'blocked') return 'blocked';
+      var s = c.starts_at ? new Date(c.starts_at).getTime() : 0;
+      var e = c.ends_at ? new Date(c.ends_at).getTime() : Infinity;
+      if (now < s) return 'scheduled';
+      if (now > e) return 'ended';
+      return 'active';
+    }
+    (j.campaigns||[]).forEach(function(c){ c.resolvedStatus = resolveStatus(c); });
+
+    var actives = (j.campaigns||[]).filter(function(c){ return c.resolvedStatus === 'active'; });
+    var upcoming = (j.campaigns||[]).filter(function(c){ return c.resolvedStatus === 'scheduled'; });
     var box = document.getElementById('campaignList');
-    document.getElementById('liveCount').textContent = '진행 중 · ' + actives.length;
+    document.getElementById('liveCount').textContent = '진행 중 · ' + actives.length + (upcoming.length ? ' · 예정 ' + upcoming.length : '');
+
+    function formatDday(c){
+      if (c.resolvedStatus === 'active') {
+        if (!c.ends_at) return '상시';
+        var diffDays = Math.ceil((new Date(c.ends_at).getTime() - now) / 86400000);
+        return diffDays > 0 ? 'D-' + diffDays : '오늘 마감';
+      }
+      if (c.resolvedStatus === 'scheduled') {
+        var diffDays = Math.ceil((new Date(c.starts_at).getTime() - now) / 86400000);
+        return diffDays > 0 ? '시작까지 ' + diffDays + '일' : '곧 시작';
+      }
+      if (c.resolvedStatus === 'ended') return '종료';
+      return '';
+    }
+
     var html = '';
+
+    // 활성 캠페인 우선 표시
     actives.forEach(function(c){
-      var endsTxt = c.ends_at ? ('~ ' + new Date(c.ends_at).toISOString().slice(5,10).replace('-','/')) : '상시';
+      var dday = formatDday(c);
       var personaInfo = (j.personas && j.personas[c.persona]) || null;
       html += ''
         + '<a class="ev-card ev-fade" data-track="campaign_card" data-meta=\'{"campaign":"'+ c.id +'"}\' '
@@ -76,7 +110,7 @@
         +     '<div class="ico" style="background:'+ c.hero_color +'22">'+ (c.title.match(/^\S+/)||[''])[0] +'</div>'
         +     '<div style="flex:1;min-width:0">'
         +       '<h3 style="margin-bottom:2px">'+ escapeHtml(c.title.replace(/^\S+\s*/, '')) +'</h3>'
-        +       '<p>'+ escapeHtml(c.subtitle) +' · <b>'+ endsTxt +'</b></p>'
+        +       '<p>'+ escapeHtml(c.subtitle) +' · <b>'+ dday +'</b></p>'
         +       '<div style="margin-top:6px">'
         +         (c.bonus_coins ? '<span class="ev-chip gold">L+'+ c.bonus_coins +'</span> ' : '')
         +         (c.tags||[]).slice(0,2).map(function(t){return '<span class="ev-chip">'+ escapeHtml(t) +'</span>';}).join(' ')
@@ -86,7 +120,26 @@
         +   '</div>'
         + '</a>';
     });
-    if (!html) {
+
+    // 예정 캠페인 (활성보다 작게)
+    if (upcoming.length) {
+      html += '<div style="margin:24px 16px 6px;font-family:Jua,sans-serif;font-size:14px;color:#6b7588">📅 곧 시작</div>';
+      upcoming.forEach(function(c){
+        var dday = formatDday(c);
+        html += ''
+          + '<div class="ev-card" style="opacity:0.75;margin-top:8px">'
+          +   '<div class="ev-card-row">'
+          +     '<div class="ico" style="background:'+ c.hero_color +'22">'+ (c.title.match(/^\S+/)||[''])[0] +'</div>'
+          +     '<div style="flex:1;min-width:0">'
+          +       '<h3 style="margin-bottom:2px;font-size:14px">'+ escapeHtml(c.title.replace(/^\S+\s*/, '')) +'</h3>'
+          +       '<p style="font-size:11.5px">'+ escapeHtml(c.subtitle) +' · <b style="color:#1F4E79">'+ dday +'</b></p>'
+          +     '</div>'
+          +   '</div>'
+          + '</div>';
+      });
+    }
+
+    if (!actives.length && !upcoming.length) {
       html = '<div class="ev-card"><p>현재 진행 중인 캠페인이 없어요. 곧 새로 만나요 🌿</p></div>';
     }
     box.innerHTML = html;
